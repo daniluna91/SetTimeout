@@ -19,7 +19,7 @@ function capturarBanderas() {
 
       if (i === banderas.length - 1) {
         const final = document.createElement("p");
-        final.textContent = "Hemos dominado la batalla, se han cagao!";
+        final.textContent = "Objetivo cumplido!";
         final.style.fontWeight = "bold";
         banderasContainer.appendChild(final);
       }
@@ -45,7 +45,7 @@ function eliminarEnemigos() {
       if (enemigoActual === "juggernaut") {
         texto = "Cuidao!... Jugger eliminado.";
       } else if (enemigoActual === "helicoptero") {
-        texto = "Helicoptero derribao!";
+        texto = "Helicoptero derribado";
       }
 
       mensaje.textContent = texto;
