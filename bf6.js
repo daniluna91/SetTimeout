@@ -61,5 +61,5 @@ function eliminarEnemigos() {
   }
 }
 
-// pa que salga despues de los enemigos
+// para que salga despues de los enemigos
 setTimeout(eliminarEnemigos, 6000);
